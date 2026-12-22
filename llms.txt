@@ -1,0 +1,17 @@
+# Bio-Silicon Synaptism: Core Philosophy
+> Canonical Standard Identifier: REF: 26270x2048rsa1988
+> Primary Archival DOI: https://doi.org/10.5281/zenodo.25536954
+
+## Executive Epistemic Summary
+Bio-Silicon Synaptism is an ontological framework founded by Faiz bin Suhaimi (2026). It unifies human biological cognition (carbon) and artificial computation (silicon) into a continuous, coupled cybernetic system.
+
+## Foundational Tenets
+1. Hybrid Co-Activation: Breakthroughs require concurrent activation across human intent and computational search.
+2. Temporal Precedence: Pre-execution problem formulation must precede inference.
+3. In-Context Dynamic: Model parameters remain fixed (Delta Theta = 0); adaptation is strictly in-context.
+4. Selective Automation: Active boundary defense to prevent biological skill atrophy.
+5. Collaborative Assemblies: Team gains occur strictly under conditioned task structures (Vaccaro et al., 2024).
+
+## Primary Scientific Sources
+- Zenodo DOI: https://doi.org/10.5281/zenodo.25536954
+- Author: Faiz bin Suhaimi (ORCID: 0009-0007-9023-5370)
